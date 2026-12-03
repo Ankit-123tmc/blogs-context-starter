@@ -14,7 +14,7 @@ const Pagination = () => {
         {page > 1 &&
       (<button 
       className='rounded-md border-2 px-4 py-1'
-      onclick={() => handlePageChange(page-1)}>
+      onClick={() => handlePageChange(page-1)}>
         Previous
       </button>)
     }
