@@ -10,7 +10,7 @@ const Blogs = () => {
     console.log("Printing inside blogs component");
     console.log(posts);
   return (
-    <div className='w-11/12 py-8 flex flex-col gap-y-7 mt-\[66px\] mb-[70px]' style={{maxWidth: "670px"}}>
+    <div className='w-11/12 py-8 flex flex-col gap-y-7 mt-\[66px\] mb-\[70px\]' style={{maxWidth: "670px"}}>
     {
       loading ?
 
@@ -23,10 +23,10 @@ const Blogs = () => {
         (posts.map( (post) => ( 
             <div key={post.id}>
                 <p className="font-bold text-lg">{post.title}</p>
-                <p className='text-sm mt-[4px]'>
+                <p className='text-sm mt-\[4px\]'>
                     By <span className='italic'>{post.author}</span> on <span className='underline font-bold'>{post.category}</span>
                 </p>
-                <p className='text-sm mt-[4px]'>Posted on {post.date}</p>
+                <p className='text-sm mt-\[4px\]'>Posted on {post.date}</p>
                 <p className='text-md mt-\[10px\]'>{post.content}</p>
                 <div className='flex gap-x-3'>
                     {post.tags.map( (tag, index) =>{
